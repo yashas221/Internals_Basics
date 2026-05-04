@@ -1,0 +1,16 @@
+{
+  "health_endpoint": "/status",
+  "predict_endpoint": "/predict",
+  "port": 8080,
+  "health_response": {
+    "alive": true,
+    "service": "UrbanRide fare_amount API"
+  },
+  "test_input": {
+    "trip_km": 13.6,
+    "passenger_count": 2,
+    "is_surge": 0,
+    "traffic_index": 2
+  },
+  "prediction": 252.39
+}

@@ -1,0 +1,18 @@
+{
+  "experiment_name": "urbanride-fare-amount",
+  "models": [
+    {
+      "name": "Lasso",
+      "mae": 67.1537,
+      "rmse": 74.4936
+    },
+    {
+      "name": "RandomForest",
+      "mae": 94.2684,
+      "rmse": 115.4058
+    }
+  ],
+  "best_model": "Lasso",
+  "best_metric_name": "mae",
+  "best_metric_value": 67.1537
+}
